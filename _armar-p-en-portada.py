@@ -2,7 +2,7 @@
 import re,os
 from PIL import Image
 SRC='C:/Users/USER/Desktop/Jobs/Productos digitales/simply studio/Web/estrategia/ola1-10-12/gen/'
-P=[('P06R','p-p06'),('P08','p-p08'),('P09','p-p09'),('P10','p-p10'),('P11','p-p11'),('P12','p-p12'),('P13','p-p13'),('P14','p-p14'),('P15','p-p15'),('P16','p-p16'),('P17','p-p17'),('P19','p-p19')]
+P=[('P08','p-p08'),('P09','p-p09'),('P11','p-p11'),('P12','p-p12'),('P13','p-p13'),('P14','p-p14'),('P15','p-p15'),('P16','p-p16'),('P17','p-p17'),('P19','p-p19')]
 for s,d in P:
     o=f'assets/s-cinta/{d}.webp'
     if not os.path.exists(o):
