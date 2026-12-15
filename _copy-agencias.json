@@ -1,0 +1,78 @@
+{
+  "_nota": "Texto propio de /agencias. _sincronizar-paginas-publico.py arma la pagina desde index.html y cambia SOLO lo que esta aca. Todo HTML va tal cual (se permite <em>, <b>, <strong>). null = queda el de index.",
+  "camino": "agencias",
+  "head": {
+    "title": "Método Prompt Ads · Para quienes crean anuncios para clientes",
+    "description": "Entrégales a tus clientes anuncios con calidad de agencia grande, en minutos, desde la foto que te mandan. 7 días de garantía.",
+    "og_title": "Método Prompt Ads · Para quienes crean anuncios para clientes",
+    "og_description": "Entrégales a tus clientes anuncios con calidad de agencia grande, en minutos, desde la foto que te mandan. 7 días de garantía.",
+    "robots": "noindex,follow",
+    "canonical": "https://simplystudioai.com/agencias"
+  },
+  "portada": {
+    "eyebrow": "Para freelancers, community managers y agencias que crean anuncios para clientes",
+    "h1": "¿Creas anuncios para clientes? Entrégales anuncios de agencia grande, <em>en minutos y no en tardes.</em>",
+    "bajada": "Imagina entregar publicidad así. Arrastras un solo archivo a ChatGPT o a Gemini y tienes un estudio creativo completo trabajando para ti: con la foto que te manda tu cliente por WhatsApp, creas anuncios como los de las marcas más grandes del mundo. Le llevas una tanda de propuestas en vez de tres, cada una con su ángulo. Tu primer anuncio, en unos 15 minutos. Y si usas Claude con Claude Code, la versión automática crea la tanda, la revisa y te la entrega: tú solo apruebas.",
+    "filas": null
+  },
+  "que_es": {
+    "cambia": [
+      {
+        "titulo": "Entregas más, mejor y antes",
+        "texto": "Describes la pieza y la IA la crea contigo, con calidad de campaña. Tu tiempo se va en pensar, no en armar."
+      },
+      {
+        "titulo": "Mejores resultados para tus clientes",
+        "texto": "Más ángulos y estilos para testear en cada campaña. Meta premia la variedad, y tu cliente encuentra antes lo que vende."
+      },
+      {
+        "titulo": "Una habilidad que vale más",
+        "texto": "Dirigir la IA con criterio es lo que hoy separa a la agencia que crece de la que sigue igual."
+      },
+      {
+        "titulo": "Más clientes, mismo tiempo",
+        "texto": "Sin fotógrafo, sin estudio y sin sumar gente al equipo. El tiempo que te sobra es para el próximo cliente."
+      }
+    ],
+    "para_quien": [
+      "Freelancers",
+      "Community managers",
+      "Agencias",
+      "Diseñadores"
+    ]
+  },
+  "dolor": {
+    "titulo": "Entregas tres anuncios y se te fue la tarde. <em>El cliente mira, duda y pide otro.</em>",
+    "items": [
+      "Tu cliente te manda fotos de celular, con mala luz, y quiere anuncios que parezcan de marca grande.",
+      "Las campañas de tu cliente necesitan creativos nuevos todas las semanas para testear, y armarlos a mano no da abasto.",
+      "Buscas la idea, armas la pieza, la cambias tres veces porque «no le cerró» y la vuelves a exportar.",
+      "Usas IA para ir más rápido, pero sale con cara de IA, y tu cliente lo nota.",
+      "Compites con agencias que tienen fotógrafo, estudio y equipo. Tú tienes tu computadora."
+    ],
+    "verdad": "Tu cliente no te paga por horas: te paga por anuncios que vendan. <strong>Si cada entrega trae más ángulos y se ve de marca grande, sus campañas tienen más con qué ganar, tu cliente se queda, te recomienda y tu trabajo vale más.</strong>"
+  },
+  "ia_no_sabe": {
+    "parrafo_perfil": "Si ya creas anuncios, el método amplifica tu criterio y multiplica lo que entregas. Si recién empiezas a trabajar para clientes, la IA te enseña paso a paso, con el producto de cada cliente, y responde cada duda.",
+    "versus": null
+  },
+  "avanzado": {
+    "bajada": "La IA ya hace el trabajo de un estudio creativo entero, y la diferencia va a estar en quién aprendió primero a dirigirla. Si trabajas para clientes, eso es que cada cliente reciba más propuestas, y mejores, sin que tú sumes horas. El que sigue haciendo todo a mano se queda atrás."
+  },
+  "para_quien": {
+    "titulo": null
+  },
+  "preguntas": {
+    "propias_arriba": [
+      "<details><summary>¿Me sirve para testear ángulos en las campañas de mis clientes?</summary><p>Sí. Con el mismo producto creas una tanda de anuncios con ángulos y estilos distintos, para probar cuál funciona en cada campaña. Los resultados también dependen de la oferta, el público y el presupuesto de cada cliente.</p></details>",
+      "<details><summary>¿Sirve para los rubros de mis clientes?</summary><p>Está pensado para anuncios de productos que se pueden fotografiar: moda, belleza, comida, accesorios, tecnología y hogar. Puedes aplicarlo a tu marca o a los productos de tus clientes.</p></details>"
+    ],
+    "quitar_de_index": [
+      "¿Sirve para mi rubro?"
+    ]
+  },
+  "cierre": {
+    "camino_1": "Cerrar esta página y que tu próxima entrega se vea igual que la última.",
+    "camino_2": "O aprender hoy a entregar anuncios de agencia grande en minutos, con el método que tu competencia todavía no conoce."
+  }
+}

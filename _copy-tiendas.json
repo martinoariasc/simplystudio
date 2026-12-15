@@ -1,0 +1,83 @@
+{
+  "_nota": "Texto propio de /tiendas. _sincronizar-paginas-publico.py arma la pagina desde index.html y cambia SOLO lo que esta aca. Todo HTML va tal cual (se permite <em>, <b>, <strong>). null = queda el de index.",
+  "camino": "tiendas",
+  "head": {
+    "title": "Método Prompt Ads · Para tiendas online y marcas propias",
+    "description": "Con las fotos de tu celular, aprende a crear anuncios que se ven como los de las marcas más grandes del mundo. Primer anuncio en unos 15 minutos. 7 días de garantía.",
+    "og_title": "Método Prompt Ads · Para tiendas online y marcas propias",
+    "og_description": "Con las fotos de tu celular, aprende a crear anuncios que se ven como los de las marcas más grandes del mundo. Primer anuncio en unos 15 minutos. 7 días de garantía.",
+    "robots": "noindex,follow",
+    "canonical": "https://simplystudioai.com/tiendas"
+  },
+  "portada": {
+    "eyebrow": "Para tiendas online y marcas propias que venden con anuncios en Meta",
+    "h1": "Crea anuncios como los de las marcas más grandes del mundo <em>para tu tienda.</em>",
+    "bajada": "Imagina vender con publicidad así. Arrastras un solo archivo a ChatGPT o a Gemini y tienes un director creativo de agencia grande trabajando para tu marca: con las fotos de tu celular, creas anuncios con calidad de campaña. Y cuando tu marca se ve así, la gente valora más lo que vendes y le resulta más fácil comprarte. Tu primer anuncio, en unos 15 minutos. Y si usas Claude con Claude Code, la versión automática crea por ti y tú solo apruebas.",
+    "filas": null
+  },
+  "que_es": {
+    "cambia": [
+      {
+        "titulo": "Más confianza, más ventas",
+        "texto": "Un anuncio de marca grande hace que tu producto se vea como lo que vale, y que la gente lo tome en serio."
+      },
+      {
+        "titulo": "Pagas una vez",
+        "texto": "Sin suscripción: lo pagas una vez y es tuyo para siempre."
+      },
+      {
+        "titulo": "Tu tiempo vuelve a ser tuyo",
+        "texto": "Describes el anuncio que quieres y la IA lo crea contigo. Las horas que hoy se van en diseño vuelven a tu negocio."
+      },
+      {
+        "titulo": "No dependes de nadie",
+        "texto": "Creas los anuncios de tu marca tú mismo, cuando los necesitas, sin esperar a un diseñador ni a una agencia."
+      }
+    ],
+    "para_quien": [
+      "Tiendas online",
+      "Marcas propias",
+      "Emprendedores"
+    ]
+  },
+  "dolor": {
+    "titulo": "Si tu anuncio se ve barato, <em>tu producto se ve barato.</em>",
+    "items": [
+      "Publicas, pagas publicidad y la gente sigue de largo, aunque tu producto sea mejor que el de la competencia.",
+      "Una sesión de fotos cuesta cientos de dólares, y cada pieza que le pides a un diseñador se paga aparte.",
+      "Pasas la tarde en Canva y el resultado se ve como el de todos.",
+      "Probaste con IA y salió con cara de IA: piel de plástico, el producto cambiado, nada que dé confianza.",
+      "Ves marcas que venden lo mismo que tú, más caro, solo porque se ven mejor."
+    ],
+    "verdad": "La gente decide en un segundo, con los ojos, si tu producto vale lo que cuesta. <strong>Un anuncio que da confianza se compra; uno que se ve barato se ignora, por bueno que sea lo que vendes. Queremos ayudarte a que tu anuncio se vea a la altura de tu producto.</strong>"
+  },
+  "ia_no_sabe": {
+    "parrafo_perfil": "No necesitas saber diseñar: la IA te enseña paso a paso, con tu producto, y responde cada duda. Si ya sabes, el método amplifica tu criterio y te lleva más lejos, más rápido.",
+    "versus": {
+      "feo": {
+        "base": "assets/feos/feo-bolso",
+        "aria": "Ampliar el anuncio genérico del bolso",
+        "alt": "Anuncio genérico de un bolso"
+      },
+      "premium": {
+        "base": "assets/nov/versus-bolso-premium",
+        "aria": "Ampliar el anuncio premium del bolso",
+        "alt": "Anuncio premium del mismo bolso"
+      }
+    }
+  },
+  "avanzado": {
+    "bajada": "La IA ya hace el trabajo de un estudio creativo entero, y la diferencia va a estar en quién aprendió primero a dirigirla. Si tienes una tienda online o una marca propia, eso es lanzar cada producto con anuncios de marca grande desde el primer día. El que sigue haciendo todo a mano se queda atrás."
+  },
+  "para_quien": {
+    "titulo": "Para tu tienda. <em>Para tu marca.</em>"
+  },
+  "preguntas": {
+    "propias_arriba": [],
+    "quitar_de_index": []
+  },
+  "cierre": {
+    "camino_1": "Cerrar esta página y que tu próximo anuncio se vea igual que el último.",
+    "camino_2": "O aprender hoy a crear anuncios de marca grande para tu tienda, antes que tu competencia."
+  }
+}

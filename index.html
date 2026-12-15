@@ -402,7 +402,7 @@ var a=el.querySelector('[data-pop-antes]');if(a)a.textContent=o.precio;el.hidden
 try{window.fbq&&fbq('trackCustom','PopupVisto',{precio:57})}catch(e){}}
 window.ssAbrirPop57=abrir;
 function cerrar(){el.classList.remove('ver');setTimeout(function(){el.hidden=true},360)}
-document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)abrir()});addEventListener('pageshow',function(e){if(e.persisted){compro=false;setTimeout(abrir,1500)}});if(/hotmart\./i.test(document.referrer||'')){desde=Date.now()+1500;setTimeout(abrir,1600)}if(PRE)setTimeout(abrir,1200);
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)abrir()});addEventListener('pageshow',function(e){if(e.persisted){compro=false;setTimeout(abrir,1500)}});if(/hotmart\./i.test(document.referrer||'')){desde=Date.now()+1500;setTimeout(abrir,1600)}if(PRE){var k0=el.querySelector('.pop57-k'),t0=el.querySelector('.pop57-t');if(k0)k0.textContent='Tu precio especial de hoy';if(t0)t0.textContent='Activado solo para ti.';setTimeout(abrir,1200)}
 var c=document.querySelector('.price-reveal')||document.getElementById('precio');
 if(c&&'IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){vio=true;clearTimeout(tp);tp=setTimeout(abrir,25e3)}else clearTimeout(tp)})},{threshold:.35}).observe(c);
 var tactil=window.matchMedia&&matchMedia('(hover: none)').matches;

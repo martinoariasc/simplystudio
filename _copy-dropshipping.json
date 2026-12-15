@@ -1,0 +1,235 @@
+{
+  "_nota": "Texto propio de /dropshipping. _sincronizar-paginas-publico.py arma la pagina desde index.html y cambia SOLO lo que esta aca. Todo HTML va tal cual (se permite <em>, <b>, <strong>). null = queda el de index.",
+  "camino": "dropshipping",
+  "head": {
+    "title": "Método Prompt Ads · Para dropshippers",
+    "description": "Las fotos del proveedor, convertidas en anuncios de marca grande. Más creativos, más ángulos y más productos testeados. 7 días de garantía.",
+    "og_title": "Método Prompt Ads · Para dropshippers",
+    "og_description": "Las fotos del proveedor, convertidas en anuncios de marca grande. Más creativos, más ángulos y más productos testeados. 7 días de garantía.",
+    "robots": "noindex,follow",
+    "canonical": "https://simplystudioai.com/dropshipping"
+  },
+  "portada": {
+    "eyebrow": "Para dropshippers que pautan en Meta y necesitan creativos nuevos todas las semanas",
+    "h1": "Aprende a crear <em>+50 anuncios premium</em> en minutos para cada producto que testeas.",
+    "bajada": "Imagina testear cada producto con publicidad así. Arrastras un solo archivo a ChatGPT o a Gemini y, desde las fotos del proveedor, por malas que sean, creas anuncios que se ven como los de las marcas más grandes del mundo. Mientras tu competencia sube la misma foto que todos, tú sales el mismo día con una tanda de creativos distintos para testear. Tu primer anuncio, en unos 15 minutos.",
+    "filas": {
+      "A": [
+        {
+          "src": "assets/s-ds/ds-01.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-02.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-03.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-04.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-05.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-06.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-07.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-08.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-09.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-10.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-11.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-12.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-13.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-14.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-15.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-16.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-17.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-18.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        }
+      ],
+      "B": [
+        {
+          "src": "assets/s-ds/ds-19.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-20.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-21.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-22.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-23.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-24.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-25.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-26.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-27.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-28.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-29.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-30.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-31.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-32.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-33.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-34.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-35.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        },
+        {
+          "src": "assets/s-ds/ds-36.webp",
+          "alt": "Anuncio hecho con el Método Prompt Ads"
+        }
+      ]
+    }
+  },
+  "que_es": {
+    "cambia": [
+      {
+        "titulo": "Testeas más productos",
+        "texto": "Sin esperar a un editor: describes el creativo y la IA lo crea contigo. Llegas antes a saber qué producto vende y cuál apagar."
+      },
+      {
+        "titulo": "Más ángulos por producto",
+        "texto": "Cada producto sale con varios ángulos y estilos distintos para probar. Meta premia la variedad, y tú la tienes el mismo día."
+      },
+      {
+        "titulo": "Te separas de la competencia",
+        "texto": "Mismo producto que otras tiendas, otro nivel de anuncio. Y la gente le compra al que se ve mejor."
+      },
+      {
+        "titulo": "Sin pagar por cada creativo",
+        "texto": "Sin editores por pieza, sin sesiones de fotos y sin pagar herramientas que te prometen ángulos ganadores. Pagas una vez y es tuyo."
+      }
+    ],
+    "para_quien": [
+      "Dropshippers",
+      "Tiendas online",
+      "Emprendedores"
+    ]
+  },
+  "dolor": {
+    "titulo": "Todos venden tu mismo producto. <em>Con la misma foto del proveedor.</em>",
+    "items": [
+      "Las fotos del proveedor son pésimas: fondos raros, textos en chino y mala luz.",
+      "Tu competencia sube las mismas fotos que tú, y el cliente no tiene ninguna razón para comprarte a ti.",
+      "Para testear un producto necesitas varios creativos, y armarlos te come días o te cuesta un editor por pieza.",
+      "Tus anuncios se queman en días, y vuelves a empezar con el producto siguiente.",
+      "Probaste con IA y salió con cara de IA: el producto cambiado y nada que dé confianza."
+    ],
+    "verdad": "En dropshipping gana el que testea más rápido y se ve mejor. <strong>Si tus creativos se ven de marca y los tienes el mismo día, testeas más productos, llegas antes al ganador y le sacas ventaja a todos los que siguen subiendo la foto del proveedor.</strong>"
+  },
+  "ia_no_sabe": {
+    "parrafo_perfil": "En dropshipping, ese camino es un ángulo y un estilo distintos en cada creativo, con el producto del proveedor intacto.",
+    "versus": {
+      "feo": {
+        "base": "assets/feos/feo-bolso",
+        "aria": "Ampliar el anuncio genérico del bolso",
+        "alt": "Anuncio genérico de un bolso"
+      },
+      "premium": {
+        "base": "assets/nov/versus-bolso-premium",
+        "aria": "Ampliar el anuncio premium del bolso",
+        "alt": "Anuncio premium del mismo bolso"
+      }
+    }
+  },
+  "avanzado": {
+    "bajada": "La IA ya hace el trabajo de un estudio creativo entero, y la diferencia va a estar en quién aprendió primero a dirigirla. Si haces dropshipping, eso es que cada producto que pruebas salga con creativos propios, distintos a los de todas las tiendas que lo venden. El que sigue haciendo todo a mano se queda atrás."
+  },
+  "para_quien": {
+    "titulo": "Para tu tienda. <em>Para cada producto que testeas.</em>"
+  },
+  "preguntas": {
+    "propias_arriba": [
+      "<details><summary>¿Sirve con las fotos del proveedor?</summary><p>Sí. Son fotos de tu producto, y el método te enseña qué sumar para que la IA lo respete y lo lleve a una imagen de marca. Cuantos más ángulos tengas, mejor sale, y la IA te va pidiendo lo que falta.</p></details>",
+      "<details><summary>¿Me sirve para testear productos?</summary><p>Sí, es para eso. Con el mismo producto creas una tanda de anuncios con ángulos y estilos distintos, para probar cuál funciona antes de invertir más. Lo que el método no te da son los productos ganadores: elegirlos sigue siendo tu trabajo.</p></details>"
+    ],
+    "quitar_de_index": []
+  },
+  "cierre": {
+    "camino_1": "Cerrar esta página y testear tu próximo producto con los mismos creativos de siempre.",
+    "camino_2": "O aprender hoy a crear tus propios creativos de marca grande, antes que tu competencia."
+  }
+}
