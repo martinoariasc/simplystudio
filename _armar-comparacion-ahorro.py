@@ -11,7 +11,7 @@ BLOQUE='''<div class="mv-ahorro" id="mvAhorro">
     <div class="mv-barra" style="--v:.3"><div class="mv-barra-txt"><span>Un diseñador freelance</span><em>cobra unos USD 30 por anuncio</em></div><b data-n="1500">USD 1.500</b><i></i></div>
     <div class="mv-barra mv-barra-tu" style="--v:.035"><div class="mv-barra-txt"><span><span class="mv-marca mv-marca-serif">Método Prompt Ads</span></span><em>un solo pago, y es tuyo</em></div><b data-n="67" data-ahorro-p>USD 67</b><i></i></div>
   </div>
-  <p class="mv-ahorro-gana">Ahorras más de USD 4.900 frente a una agencia.<span>Son USD <span data-ahorro-xa>1,34</span> por anuncio en tus primeros 50, y no se termina ahí: creas todos los que quieras y el método no se vuelve a pagar.</span></p>
+  <p class="mv-ahorro-gana">Ahorras más de USD 4.900 frente a una agencia.</p>
   <p class="mv-ahorro-cierre">La agencia, la sesión y el diseñador <b>se vuelven a pagar cada vez que necesitas anuncios nuevos.</b> El método lo pagas una vez y es tuyo.</p>
   <small class="mv-ahorro-nota">Valores de referencia del mercado. Puedes empezar gratis con Gemini; para aprovecharlo al máximo, te recomendamos un plan de pago de ChatGPT o Gemini.</small>
 </div>
