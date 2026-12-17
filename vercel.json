@@ -1,5 +1,5 @@
 {
-  "rewrites": [{"source":"/agencias","destination":"/agencias.html"},{"source":"/tiendas","destination":"/tiendas.html"},{"source":"/dropshipping","destination":"/dropshipping.html"}],
+  "redirects": [{"source":"/agencias","destination":"/","permanent":false},{"source":"/agencias.html","destination":"/","permanent":false},{"source":"/tiendas","destination":"/","permanent":false},{"source":"/tiendas.html","destination":"/","permanent":false},{"source":"/dropshipping","destination":"/","permanent":false},{"source":"/dropshipping.html","destination":"/","permanent":false}],
   "headers": [
     {
       "source": "/(.*)",
