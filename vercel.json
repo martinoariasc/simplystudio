@@ -1,6 +1,6 @@
 {
-  "redirects": [{"source":"/agencias","destination":"/","permanent":false},{"source":"/agencias.html","destination":"/","permanent":false},{"source":"/tiendas","destination":"/","permanent":false},{"source":"/tiendas.html","destination":"/","permanent":false},{"source":"/dropshipping","destination":"/","permanent":false},{"source":"/dropshipping.html","destination":"/","permanent":false}],
-  "headers": [
+  "redirects": [{"source":"/prompt-ads","destination":"/prompt-ads/","permanent":false},{"source":"/agencias","destination":"/","permanent":false},{"source":"/agencias.html","destination":"/","permanent":false},{"source":"/tiendas","destination":"/","permanent":false},{"source":"/tiendas.html","destination":"/","permanent":false},{"source":"/dropshipping","destination":"/","permanent":false},{"source":"/dropshipping.html","destination":"/","permanent":false}],
+  "headers": [{"source":"/prompt-ads/(.*)\\.(webp|jpg|png|svg|woff2|css|js)","headers":[{"key":"Cache-Control","value":"public, max-age=86400, stale-while-revalidate=604800"}]},
     {
       "source": "/(.*)",
       "headers": [
