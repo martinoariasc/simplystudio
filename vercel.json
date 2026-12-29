@@ -1,6 +1,69 @@
 {
-  "redirects": [{"source":"/prompt-ads","destination":"/prompt-ads/","permanent":false},{"source":"/agencias","destination":"/","permanent":false},{"source":"/agencias.html","destination":"/","permanent":false},{"source":"/tiendas","destination":"/","permanent":false},{"source":"/tiendas.html","destination":"/","permanent":false},{"source":"/dropshipping","destination":"/","permanent":false},{"source":"/dropshipping.html","destination":"/","permanent":false}],
-  "headers": [{"source":"/prompt-ads/(.*)\\.(webp|jpg|png|svg|woff2|css|js)","headers":[{"key":"Cache-Control","value":"public, max-age=86400, stale-while-revalidate=604800"}]},
+  "redirects": [
+    {
+      "source": "/prompt-ads",
+      "destination": "/prompt-ads/",
+      "permanent": false
+    },
+    {
+      "source": "/agencias",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/agencias.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/tiendas",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/tiendas.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dropshipping",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dropshipping.html",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/prompt-ads/(.*)\\.(webp|jpg|png|svg|woff2|css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(v3|img-of|barrera|versiones|editor)/(.*)\\.(webp|jpg|png|svg|woff2|css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(abajo|escala|factura|frase|graficos2|historia|lectura|ofertas|ofertas2|precio|presenta|v4)\\.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [
@@ -34,6 +97,120 @@
           "value": "public, max-age=604800, stale-while-revalidate=86400"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/assets/:path*",
+      "destination": "/prompt-ads/assets/:path*"
+    },
+    {
+      "source": "/v3/:path*",
+      "destination": "/prompt-ads/v3/:path*"
+    },
+    {
+      "source": "/img-of/:path*",
+      "destination": "/prompt-ads/img-of/:path*"
+    },
+    {
+      "source": "/barrera/:path*",
+      "destination": "/prompt-ads/barrera/:path*"
+    },
+    {
+      "source": "/versiones/:path*",
+      "destination": "/prompt-ads/versiones/:path*"
+    },
+    {
+      "source": "/editor/:path*",
+      "destination": "/prompt-ads/editor/:path*"
+    },
+    {
+      "source": "/abajo.css",
+      "destination": "/prompt-ads/abajo.css"
+    },
+    {
+      "source": "/abajo.js",
+      "destination": "/prompt-ads/abajo.js"
+    },
+    {
+      "source": "/compartir.jpg",
+      "destination": "/prompt-ads/compartir.jpg"
+    },
+    {
+      "source": "/escala.css",
+      "destination": "/prompt-ads/escala.css"
+    },
+    {
+      "source": "/factura.css",
+      "destination": "/prompt-ads/factura.css"
+    },
+    {
+      "source": "/factura.js",
+      "destination": "/prompt-ads/factura.js"
+    },
+    {
+      "source": "/frase.css",
+      "destination": "/prompt-ads/frase.css"
+    },
+    {
+      "source": "/frase.js",
+      "destination": "/prompt-ads/frase.js"
+    },
+    {
+      "source": "/graficos2.css",
+      "destination": "/prompt-ads/graficos2.css"
+    },
+    {
+      "source": "/graficos2.js",
+      "destination": "/prompt-ads/graficos2.js"
+    },
+    {
+      "source": "/historia.css",
+      "destination": "/prompt-ads/historia.css"
+    },
+    {
+      "source": "/lectura.js",
+      "destination": "/prompt-ads/lectura.js"
+    },
+    {
+      "source": "/ofertas.css",
+      "destination": "/prompt-ads/ofertas.css"
+    },
+    {
+      "source": "/ofertas.js",
+      "destination": "/prompt-ads/ofertas.js"
+    },
+    {
+      "source": "/ofertas2.css",
+      "destination": "/prompt-ads/ofertas2.css"
+    },
+    {
+      "source": "/ofertas2.js",
+      "destination": "/prompt-ads/ofertas2.js"
+    },
+    {
+      "source": "/precio.css",
+      "destination": "/prompt-ads/precio.css"
+    },
+    {
+      "source": "/precio.js",
+      "destination": "/prompt-ads/precio.js"
+    },
+    {
+      "source": "/presenta.css",
+      "destination": "/prompt-ads/presenta.css"
+    },
+    {
+      "source": "/presenta.js",
+      "destination": "/prompt-ads/presenta.js"
+    },
+    {
+      "source": "/v4.css",
+      "destination": "/prompt-ads/v4.css"
+    },
+    {
+      "source": "/v4.js",
+      "destination": "/prompt-ads/v4.js"
     }
   ]
 }
