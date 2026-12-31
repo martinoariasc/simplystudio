@@ -31,7 +31,7 @@ var CSS='.ac-barra{isolation:isolate;overflow:hidden;display:flex;align-items:ce
 +'.ac-barra:hover{color:#fff}.ac-barra:focus-visible{outline:2px solid #F6F2EA;outline-offset:-4px}.ac-barra i{font-style:normal;flex:none}.ac-barra b{font-family:var(--serif,"Instrument Serif",Georgia,serif);font-style:italic;font-weight:400;font-size:1.6em;line-height:1;letter-spacing:-.01em;margin-right:.12em}.ac-barra strong{font-weight:600}@media(max-width:479px){.ac-barra span span{display:block}}.ac-barra{position:sticky;top:0;z-index:70}header{top:var(--acb,36px)}'
 +'#precio .ac{margin:0;text-align:inherit}#precio .ac-k{margin:14px 0 8px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}'
 +'#precio .ac-t{margin:0 0 16px;max-width:none;font-size:15px;line-height:1.5;opacity:.82;text-wrap:pretty}'
-+'#precio .ac-v{margin:0;font-size:15px;opacity:.6}#precio .ac-tu{margin:12px 0 -4px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}'
++'#precio .ac-tu{margin:12px 0 -4px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}'
 +'#precio .ac-d{margin:4px 0 0;font-size:13.5px;opacity:.65}'
 +'#precio.ac-ya>:not(.ac-soy){display:none!important}#precio .ac-soy{text-align:center;padding:28px 0}#precio .ac-soy p{margin:0 0 20px;font-size:22px;line-height:1.3}';
 var COMPRADOR_CSS='a.checkout,.gst-c,.pl-precio,.fa-z .fa-t,.ft-z .fa-t{display:none!important}';
@@ -62,7 +62,7 @@ function monta(){
   var alto=function(){document.documentElement.style.setProperty('--acb',ba.offsetHeight+'px')};alto();window.addEventListener('resize',alto);window.addEventListener('load',alto);
   var c=p&&p.querySelector('.v4-pr-cifra');
   if(c){
-    c.parentNode.insertBefore(crea('div','ac','<p class="ac-k">Precio especial 2027</p><p class="ac-t">Queremos que empieces el año con imágenes que venden. Hasta el '+HASTA+', tu acceso tiene un precio especial.</p><p class="ac-v">Valor: USD '+VALOR+'</p><p class="ac-tu">Tu acceso:</p>'),c);
+    c.parentNode.insertBefore(crea('div','ac','<p class="ac-k">Precio especial 2027</p><p class="ac-t">Queremos que empieces el año con imágenes que venden. Hasta el '+HASTA+', tu acceso tiene un precio especial.</p><p class="ac-tu">Tu acceso hoy:</p>'),c);
     var pago=p.querySelector('.v4-pr-pago')||c;
     pago.parentNode.insertBefore(crea('p','ac-d','El '+DESDE+' sube nuevamente a USD '+VALOR+'.'),pago.nextSibling);
   }
