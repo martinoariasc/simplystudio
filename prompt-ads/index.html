@@ -59,7 +59,7 @@ function monta(){
     if(p){p.classList.add('ac-ya');p.appendChild(crea('div','ac-soy','<p>Ya tienes el Método Prompt Ads.</p><a class="btn" href="'+CLUB+'">Entrar a mi curso</a>'))}
     return;
   }
-  var ba=crea('a','ac-barra','<i class="ac-luz" aria-hidden="true"></i><span class="ac-tx"><b>Precio especial</b> para empezar bien el 2027. <span>El '+DESDE+' sube nuevamente a <strong>USD&nbsp;'+VALOR+'</strong>.</span></span>');ba.setAttribute('href','#precio');
+  var ba=crea('a','ac-barra','<i class="ac-luz" aria-hidden="true"></i><span class="ac-tx"><b>Precio especial de Año Nuevo.</b> <span>El '+DESDE+' sube nuevamente a <strong>USD&nbsp;'+VALOR+'</strong>.</span></span>');ba.setAttribute('href','#precio');
   var hueco=crea('div','ac-hueco','');hueco.setAttribute('aria-hidden','true');
   document.body.insertBefore(hueco,document.body.firstChild);document.body.insertBefore(ba,hueco);
   /* el color de arriba del celular (hora, isla) acompaña a la barra, así no queda una tira de otro color */
