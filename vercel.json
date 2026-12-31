@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/prompt-ads/en",
+      "destination": "/prompt-ads/en/",
+      "permanent": false
+    },
+    {
       "source": "/prompt-ads",
       "destination": "/prompt-ads/",
       "permanent": false
@@ -211,6 +216,10 @@
     {
       "source": "/v4.js",
       "destination": "/prompt-ads/v4.js"
+    },
+    {
+      "source": "/prompt-ads/en/:path*",
+      "destination": "/prompt-ads/:path*"
     }
   ]
 }
