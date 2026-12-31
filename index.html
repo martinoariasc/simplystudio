@@ -27,8 +27,8 @@ function fecha(ms){var d=new Date(ms-3*36e5);return d.getUTCDate()+' de '+MES[d.
 var HASTA=fecha(FIN),DESDE=fecha(FIN+1000),CUBRE=VALOR-C.PRECIO;
 var UNO=(Math.ceil(C.PRECIO/50*20)/20).toFixed(2).replace('.',',');
 
-var CSS='.ac-barra{display:flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:7px 14px;background:#141413;color:#F6F2EA;font-size:12.5px;line-height:1.35;text-align:center;text-decoration:none;text-wrap:balance}'
-+'.ac-barra:hover{color:#fff}.ac-barra:focus-visible{outline:2px solid #F6F2EA;outline-offset:-4px}.ac-barra i{font-style:normal;flex:none}.ac-barra b{font-weight:600}@media(max-width:479px){.ac-barra span span{display:block}}.ac-barra{position:sticky;top:0;z-index:70}header{top:var(--acb,36px)}'
+var CSS='.ac-barra{isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:50px;padding:8px 14px 10px;background:linear-gradient(100deg,#14231B 0%,#22382B 30%,#2F5B3E 50%,#22382B 70%,#14231B 100%);color:#FBF7EF;font-size:13.5px;line-height:1.35;text-align:center;text-decoration:none;text-wrap:balance}.ac-barra::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:0;width:55%;background:linear-gradient(100deg,transparent,rgba(190,224,192,.24) 50%,transparent);transform:translateX(-110%);animation:acluz 7s cubic-bezier(.45,0,.35,1) infinite}.ac-barra::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(251,247,239,.6) 50%,transparent)}@keyframes acluz{0%{transform:translateX(-110%)}65%,100%{transform:translateX(200%)}}@media(prefers-reduced-motion:reduce){.ac-barra::before{animation:none}}'
++'.ac-barra:hover{color:#fff}.ac-barra:focus-visible{outline:2px solid #F6F2EA;outline-offset:-4px}.ac-barra i{font-style:normal;flex:none}.ac-barra b{font-family:var(--serif,"Instrument Serif",Georgia,serif);font-style:italic;font-weight:400;font-size:1.6em;line-height:1;letter-spacing:-.01em;margin-right:.12em}.ac-barra strong{font-weight:600}@media(max-width:479px){.ac-barra span span{display:block}}.ac-barra{position:sticky;top:0;z-index:70}header{top:var(--acb,36px)}'
 +'#precio .ac{margin:0;text-align:inherit}#precio .ac-k{margin:14px 0 8px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}'
 +'#precio .ac-t{margin:0 0 16px;max-width:none;font-size:15px;line-height:1.5;opacity:.82;text-wrap:pretty}'
 +'#precio .ac-v{margin:0;font-size:15px;opacity:.6}#precio .ac-tu{margin:12px 0 -4px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}'
@@ -57,7 +57,7 @@ function monta(){
     if(p){p.classList.add('ac-ya');p.appendChild(crea('div','ac-soy','<p>Ya tienes el Método Prompt Ads.</p><a class="btn" href="'+CLUB+'">Entrar a mi curso</a>'))}
     return;
   }
-  var ba=crea('a','ac-barra','<span><b>Precio especial</b> para empezar bien el 2027. <span>El '+DESDE+' sube nuevamente a USD&nbsp;'+VALOR+'.</span></span>');ba.setAttribute('href','#precio');
+  var ba=crea('a','ac-barra','<span><b>Precio especial</b> para empezar bien el 2027. <span>El '+DESDE+' sube nuevamente a <strong>USD&nbsp;'+VALOR+'</strong>.</span></span>');ba.setAttribute('href','#precio');
   document.body.insertBefore(ba,document.body.firstChild);
   var alto=function(){document.documentElement.style.setProperty('--acb',ba.offsetHeight+'px')};alto();window.addEventListener('resize',alto);window.addEventListener('load',alto);
   var c=p&&p.querySelector('.v4-pr-cifra');
